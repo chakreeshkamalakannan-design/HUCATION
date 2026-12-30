@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const steps = [
   ["Say your dream", "Write it the way you would tell a friend."],
-  ["Choose who sees it", "Keep it to yourself or share it with signed-in members."],
+  ["Choose who sees it", "Keep it private, share it with members, or show it to everyone."],
   ["Find your people", "Coming next: discover members whose dreams connect with yours."],
 ];
 
@@ -13,7 +13,10 @@ export default function Home() {
         <div>
           <h1>Somewhere, someone dreams like you.</h1>
           <p className="lead">Tell us what you want to make, learn or explore. No resume or job title needed.</p>
-          <Link href="/login" className="btn">Start with your dream</Link>
+          <div className="flex flex-wrap gap-3">
+            <Link href="/login" className="btn">Start with your dream</Link>
+            <Link href="/people" className="quiet">Browse as a guest</Link>
+          </div>
         </div>
         <svg className="sky" viewBox="0 0 440 340" role="img" aria-label="Example: two related dreams joined by a line">
           <line x1="70" y1="90" x2="300" y2="230" />

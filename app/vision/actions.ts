@@ -13,7 +13,7 @@ export async function saveVision(form: FormData) {
     dream: text("dream", 1000),
     interests: text("interests", 500),
     learning: text("learning", 500),
-    visibility: form.get("visibility") === "members" ? "members" : "private",
+    visibility: ["members", "public"].includes(String(form.get("visibility"))) ? String(form.get("visibility")) : "private",
   });
   redirect(error ? "/vision?m=fail" : "/vision?m=saved");
 }

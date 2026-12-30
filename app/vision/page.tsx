@@ -15,6 +15,7 @@ export default async function Vision({ searchParams }: { searchParams: Promise<{
         <h1 className="text-5xl">My Vision</h1>
         <p className="lead">Your dream comes first. Everything else can be added later.</p>
         <form action={signOut}><button className="quiet">Sign out</button></form>
+        <a className="underline" href="/reset">Change password</a>
       </header>
       <div className="panel">
       {m && <p role="status">{m === "saved" ? "Saved." : "Could not save. Check that the database script has run."}</p>}
@@ -27,6 +28,7 @@ export default async function Vision({ searchParams }: { searchParams: Promise<{
           <select name="visibility" defaultValue={data?.visibility ?? "private"}>
             <option value="private">Only me</option>
             <option value="members">Signed-in members</option>
+            <option value="public">Everyone, including guests</option>
           </select>
         </label>
         <button className="btn">Save my vision</button>

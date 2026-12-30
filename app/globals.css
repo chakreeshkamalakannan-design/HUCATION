@@ -48,3 +48,8 @@ label { display:grid; gap:.45rem; }
   .brand { display:block; margin-bottom:1rem; }
   .chat { grid-template-columns:16rem 1fr; }
 }
+@media (prefers-color-scheme: light) {
+  :root { --bg:#f7f6f2; --panel:#fff; --line:#d9d6cd; --text:#1c1d22; --soft:#5d5c57; --you:#3e4cb3; --them:#8a5310; }
+  html { color-scheme:light; }
+}
+button:disabled { opacity:.6; cursor:wait; }

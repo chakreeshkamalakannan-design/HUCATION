@@ -1,7 +1,7 @@
 import Link from "next/link";
 import "./globals.css";
 
-export const metadata = { title: "OTIOSE", description: "Somewhere, someone dreams like you." };
+export const metadata = { title: "HUCATION", description: "Somewhere, someone dreams like you." };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -12,7 +12,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <body>
         <div className="shell">
           <nav className="side">
-            <Link href="/" className="serif text-2xl brand">Otiose</Link>
+            <Link href="/" className="serif text-2xl brand">Hucation</Link>
             <Link href="/people">Discover</Link>
             <Link href="/messages">Messages</Link>
             <Link href="/vision">My Vision</Link>

@@ -1,4 +1,4 @@
-# OTIOSE (stage 1)
+# HUCATION (stage 1)
 1. Install Node.js LTS from https://nodejs.org, then open PowerShell in this folder.
 2. `npm install`
 3. Create a free project at https://supabase.com. In SQL Editor, run supabase/migrations/001_visions.sql.
